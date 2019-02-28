@@ -50,7 +50,8 @@ $urlEditor->getFull();
 // http://example.com/page?foo=bar#lorem-ipsum
 ```
 
-To edit parts of the URL, see the other Wiki pages.  
+### To edit parts of the URL, see the other Wiki pages.
+
 When you're satisfied with how the URL looks, you can redirect to it, optionally providing an HTTP status code.  
 Of course you should be careful when using 301 redirects, unless you know what you're doing. The default status code is 302 for safety.
 
