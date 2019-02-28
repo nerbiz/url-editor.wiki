@@ -39,3 +39,25 @@ $urlEditor->isSecure();
 $urlEditor->setIsSecure(false);
 // http://example.com/page?foo=bar#lorem-ipsum
 ```
+
+To get the base URL or the full URL, use the following:
+
+```php
+$urlEditor->getBase();
+// http://example.com
+
+$urlEditor->getFull();
+// http://example.com/page?foo=bar#lorem-ipsum
+```
+
+To edit parts of the URL, see the other Wiki pages.  
+When you're satisfied with how the URL looks, you can redirect to it, optionally providing an HTTP status code.  
+Of course you should be careful when using 301 redirects, unless you know what you're doing. The default status code is 302 for safety.
+
+```php
+$urlEditor->redirect();
+// Redirect with status code 302
+
+$urlEditor->redirect(404);
+// Redirect with a status code of your choosing
+```
