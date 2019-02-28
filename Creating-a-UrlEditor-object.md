@@ -30,7 +30,7 @@ Array
 */
 ```
 
-But that is a little mundane, there are more interesting things to do, like seeing if the URL is secure, or change that.
+But that is a little mundane, there are more interesting things to do, like seeing if the URL is secure, or change that, or change the hostname of the URL.
 
 ```php
 $urlEditor->isSecure();
@@ -38,6 +38,9 @@ $urlEditor->isSecure();
 
 $urlEditor->setIsSecure(false);
 // http://example.com/page?foo=bar#lorem-ipsum
+
+$urlEditor->setHost('example.org');
+// http://example.org/page?foo=bar#lorem-ipsum
 ```
 
 To get the base URL or the full URL, use the following:
