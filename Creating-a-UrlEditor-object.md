@@ -58,6 +58,6 @@ Of course you should be careful when using 301 redirects, unless you know what y
 $urlEditor->redirect();
 // Redirect with status code 302
 
-$urlEditor->redirect(404);
+$urlEditor->redirect(304);
 // Redirect with a status code of your choosing
 ```
