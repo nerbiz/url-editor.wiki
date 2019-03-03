@@ -13,3 +13,5 @@ $urlEditor->getHost()->getSubdomains()->fromHost(
 );
 // one.two
 ```
+
+Refer to the interfaces and trait for all the ways to edit the subdomains.
