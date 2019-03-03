@@ -25,3 +25,13 @@ $urlEditor->getHost()->setBasename('other-example');
 ```
 
 To change the subdomains and/or TLD, have a look at [Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains) and [Tld](https://github.com/nerbiz/url-editor/wiki/Tld).
+
+## Composition
+
+This class contains [Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains) and [Tld](https://github.com/nerbiz/url-editor/wiki/Tld).
+
+Getters:
+```php
+$subdomains = $urlEditor->getSubdomains();
+$tld = $urlEditor->getTld();
+```
