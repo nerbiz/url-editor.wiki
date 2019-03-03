@@ -4,6 +4,9 @@ Example URL:
 ```php
 $url = 'https://example.com';
 $urlEditor = new UrlEditor($url);
+
+// Get the TLD object
+$tld = $urlEditor->getHost()->getTld();
 ```
 
 The TLD values are set based on a [Host](https://github.com/nerbiz/url-editor/wiki/Host) object, which can also be set after constructing:
