@@ -32,6 +32,6 @@ This class contains [Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdo
 
 Getters:
 ```php
-$subdomains = $urlEditor->getSubdomains();
-$tld = $urlEditor->getTld();
+$subdomains = $urlEditor->getHost()->getSubdomains();
+$tld = $urlEditor->getHost()->getTld();
 ```
