@@ -1,0 +1,17 @@
+This class implements the [Stringable](https://github.com/nerbiz/url-editor/wiki/Stringable), [Arrayable](https://github.com/nerbiz/url-editor/wiki/Arrayable) and [Jsonable](https://github.com/nerbiz/url-editor/wiki/Jsonable) interfaces, and has the [HasArray](https://github.com/nerbiz/url-editor/wiki/HasArray) trait.
+
+Example URL:
+```php
+$url = 'https://example.com';
+$urlEditor = new UrlEditor($url);
+```
+
+The TLD values are set based on a [Host](https://github.com/nerbiz/url-editor/wiki/Host) object, which can also be set after constructing:
+```php
+$urlEditor->getHost()->getTld()->fromHost(
+    new Host('http://example.co.uk')
+);
+// co.uk
+```
+
+Refer to the interfaces and trait for all the ways to edit the TLDs.
