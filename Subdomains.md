@@ -4,6 +4,9 @@ Example URL:
 ```php
 $url = 'https://subdomain.example.com';
 $urlEditor = new UrlEditor($url);
+
+// Get the subdomains object
+$subdomains = $urlEditor->getHost()->getSubdomains();
 ```
 
 The subdomain values are set based on a [Host](https://github.com/nerbiz/url-editor/wiki/Host) object, which can also be set after constructing:
