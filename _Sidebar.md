@@ -2,7 +2,7 @@
 
 [Getting started](https://github.com/nerbiz/url-editor/wiki/Getting-started)
 
-### Properties
+### Classes
 
 [Host](https://github.com/nerbiz/url-editor/wiki/Host)
 
