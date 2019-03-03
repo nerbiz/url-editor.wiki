@@ -2,7 +2,7 @@ This class implements the [Stringable](https://github.com/nerbiz/url-editor/wiki
 
 ```php
 // Get the parameters object
-$slugs = $urlEditor->getParameters();
+$parameters = $urlEditor->getParameters();
 ```
 
 Refer to the interfaces and trait for all the ways to edit the slugs.
