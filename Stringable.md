@@ -10,9 +10,9 @@ public function __toString(): string;
 
 These classes implement this interface:  
 [UrlEditor](https://github.com/nerbiz/url-editor/wiki/Getting-started)  
-Host  
-Subdomains  
-Tld  
-Slugs  
-Parameters  
-Fragment
+[Host](https://github.com/nerbiz/url-editor/wiki/Host)  
+[Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains)  
+[Tld](https://github.com/nerbiz/url-editor/wiki/Tld)  
+[Slugs](https://github.com/nerbiz/url-editor/wiki/Slugs)  
+[Parameters](https://github.com/nerbiz/url-editor/wiki/Parameters)  
+[Fragment](https://github.com/nerbiz/url-editor/wiki/Fragment)
