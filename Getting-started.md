@@ -45,3 +45,18 @@ $urlEditor->redirect();
 $urlEditor->redirect(304);
 // Redirect with a status code of your choosing
 ```
+
+## Fluent interface
+
+All the setter methods use a fluent interface, for instance:
+```php
+$url = 'https://example.com/';
+$urlEditor = new Nerbiz\UrlEditor\UrlEditor($url);
+
+$urlEditor->getSlugs()
+    ->append('one')
+    ->append('two');
+
+$urlEditor->getFull();
+// https://example.com/one/two
+```
