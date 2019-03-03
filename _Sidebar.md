@@ -9,3 +9,9 @@
 [Arrayable](https://github.com/nerbiz/url-editor/wiki/Arrayable)
 
 [Jsonable](https://github.com/nerbiz/url-editor/wiki/Jsonable)
+
+### Traits
+
+[HasArray](https://github.com/nerbiz/url-editor/wiki/HasArray)
+
+[HasAssociativeArray](https://github.com/nerbiz/url-editor/wiki/HasAssociativeArray)
