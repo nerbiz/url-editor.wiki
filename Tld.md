@@ -17,4 +17,14 @@ $urlEditor->getHost()->getTld()->fromHost(
 // co.uk
 ```
 
+The list of valid TLDs used by this class can be found at [IANA TLD list](https://data.iana.org/TLD/tlds-alpha-by-domain.txt), but it is also possible to set your own list of valid TLDs:
+```php
+$urlEditor->getHost()->getTld()->setValidTldList([
+    'com',
+    'co',
+    'uk',
+    ...
+]);
+```
+
 Refer to the interfaces and trait for all the ways to edit the TLDs.
