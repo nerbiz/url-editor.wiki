@@ -63,7 +63,7 @@ $urlEditor->getFull();
 
 ## Composition
 
-This class contains [Host](https://github.com/nerbiz/url-editor/wiki/Host), [Slugs](https://github.com/nerbiz/url-editor/wiki/Slugs), [Parameters](https://github.com/nerbiz/url-editor/wiki/Parameters) and [Fragment](https://github.com/nerbiz/url-editor/wiki/Fragment).
+The UrlEditor class contains [Host](https://github.com/nerbiz/url-editor/wiki/Host), [Slugs](https://github.com/nerbiz/url-editor/wiki/Slugs), [Parameters](https://github.com/nerbiz/url-editor/wiki/Parameters) and [Fragment](https://github.com/nerbiz/url-editor/wiki/Fragment).
 
 Getters:
 ```php
