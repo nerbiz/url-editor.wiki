@@ -5,7 +5,7 @@ _The fragment (anchor) of the URL will not be set when using the current URL, be
 use Nerbiz\UrlEditor\UrlEditor;
 
 // Providing a URL
-$url = 'https://example.com/page?foo=bar#lorem-ipsum';
+$url = 'https://example.com/page/subpage?foo=bar&test=1#lorem-ipsum';
 $urlEditor = new UrlEditor($url);
 
 // Using the current URL
