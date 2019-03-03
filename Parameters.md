@@ -5,4 +5,4 @@ This class implements the [Stringable](https://github.com/nerbiz/url-editor/wiki
 $parameters = $urlEditor->getParameters();
 ```
 
-Refer to the interfaces and trait for all the ways to edit the slugs.
+Refer to the interfaces and trait for all the ways to edit the parameters.
