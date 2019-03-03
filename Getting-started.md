@@ -51,7 +51,7 @@ $urlEditor->redirect(304);
 All the setter methods use a fluent interface, for instance:
 ```php
 $url = 'https://example.com/';
-$urlEditor = new Nerbiz\UrlEditor\UrlEditor($url);
+$urlEditor = new UrlEditor($url);
 
 $urlEditor->getSlugs()
     ->append('one')
@@ -59,4 +59,19 @@ $urlEditor->getSlugs()
 
 $urlEditor->getFull();
 // https://example.com/one/two
+```
+
+## Composition
+
+This class contains [Host](https://github.com/nerbiz/url-editor/wiki/Host), [Slugs](https://github.com/nerbiz/url-editor/wiki/Slugs), [Parameters](https://github.com/nerbiz/url-editor/wiki/Parameters) and [Fragment](https://github.com/nerbiz/url-editor/wiki/Fragment).
+
+Getters:
+```php
+$host = $urlEditor->getHost();
+$slugs = $urlEditor->getSlugs();
+$parameters = $urlEditor->getParameters();
+$fragment = $urlEditor->getFragment();
+
+// Alias of getFragment()
+$fragment = $urlEditor->getAnchor();
 ```
