@@ -4,6 +4,9 @@ Example URL:
 ```php
 $url = 'https://subdomain.example.com/page?foo=bar&test=1#lorem-ipsum';
 $urlEditor = new UrlEditor($url);
+
+// Get the host object
+$host = $urlEditor->getHost();
 ```
 
 You can get the full hostname, or the hostname without subdomains and TLD:
