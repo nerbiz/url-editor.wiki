@@ -1,4 +1,5 @@
-You can provide a URL to the UrlEditor's constructor, and if you don't, the current URL will be used.
+You can provide a URL to the UrlEditor's constructor, and if you don't, the current URL will be used.  
+_The fragment (anchor) of the URL will not be set when using the current URL, because it is client-side._
 
 ```php
 use Nerbiz\UrlEditor\UrlEditor;
