@@ -22,7 +22,7 @@ The list of valid TLDs used by this class is the [IANA TLD list](https://data.ia
 $urlEditor->getHost()->getTld()->setValidTldList([
     'com',
     'co',
-    'uk',
+    'uk', // .co.uk contains 2 separate TLDs
     ...
 ]);
 ```
