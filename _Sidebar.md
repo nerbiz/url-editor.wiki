@@ -10,6 +10,8 @@
 
 ↳ [Tld](https://github.com/nerbiz/url-editor/wiki/Tld)
 
+[Port](https://github.com/nerbiz/url-editor/wiki/Port)
+
 [Slugs](https://github.com/nerbiz/url-editor/wiki/Slugs)
 
 [Parameters](https://github.com/nerbiz/url-editor/wiki/Parameters)
@@ -18,11 +20,13 @@
 
 ### Interfaces
 
-[Stringable](https://github.com/nerbiz/url-editor/wiki/Stringable)
-
 [Arrayable](https://github.com/nerbiz/url-editor/wiki/Arrayable)
 
+[Intable](https://github.com/nerbiz/url-editor/wiki/Intable)
+
 [Jsonable](https://github.com/nerbiz/url-editor/wiki/Jsonable)
+
+[Stringable](https://github.com/nerbiz/url-editor/wiki/Stringable)
 
 ### Traits
 
