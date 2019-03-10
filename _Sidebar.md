@@ -4,6 +4,8 @@
 
 ### Classes
 
+[HttpAuth](https://github.com/nerbiz/url-editor/wiki/HttpAuth)
+
 [Host](https://github.com/nerbiz/url-editor/wiki/Host)
 
 ↳ [Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains)
