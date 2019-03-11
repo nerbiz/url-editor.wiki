@@ -2,18 +2,13 @@ This class implements the [Stringable](https://github.com/nerbiz/url-editor/wiki
 
 Example URL:
 ```php
-$url = 'https://example.com';
+$url = 'https://one.two.example.co.uk';
 $urlEditor = new UrlEditor($url);
 
 // Get the TLD object
-$tld = $urlEditor->getHost()->getTld();
-```
+$tld = $urlEditor->getTld();
 
-The TLD values are set based on a [Host](https://github.com/nerbiz/url-editor/wiki/Host) object, which can also be set after constructing:
-```php
-$urlEditor->getHost()->getTld()->fromHost(
-    new Host('http://example.co.uk')
-);
+echo $tld->toString();
 // co.uk
 ```
 
