@@ -2,18 +2,13 @@ This class implements the [Stringable](https://github.com/nerbiz/url-editor/wiki
 
 Example URL:
 ```php
-$url = 'https://subdomain.example.com';
+$url = 'https://one.two.example.com';
 $urlEditor = new UrlEditor($url);
 
 // Get the subdomains object
-$subdomains = $urlEditor->getHost()->getSubdomains();
-```
+$subdomains = $urlEditor->getSubdomains();
 
-The subdomain values are set based on a [Host](https://github.com/nerbiz/url-editor/wiki/Host) object, which can also be set after constructing:
-```php
-$urlEditor->getHost()->getSubdomains()->fromHost(
-    new Host('http://one.two.example.com')
-);
+echo $subdomains->toString();
 // one.two
 ```
 
