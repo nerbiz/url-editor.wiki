@@ -6,11 +6,9 @@
 
 [HttpAuth](https://github.com/nerbiz/url-editor/wiki/HttpAuth)
 
-[Host](https://github.com/nerbiz/url-editor/wiki/Host)
+[Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains)
 
-↳ [Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains)
-
-↳ [Tld](https://github.com/nerbiz/url-editor/wiki/Tld)
+[Tld](https://github.com/nerbiz/url-editor/wiki/Tld)
 
 [Port](https://github.com/nerbiz/url-editor/wiki/Port)
 
