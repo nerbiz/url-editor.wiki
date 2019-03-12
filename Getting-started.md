@@ -40,7 +40,7 @@ $urlEditor->getDomainBase();
 // example
 
 $urlEditor->setDomainBase('another-example');
-// http://one.two.another-example.com
+// https://one.two.another-example.com
 ```
 
 #### Check if a URL is valid
