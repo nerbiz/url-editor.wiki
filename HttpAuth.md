@@ -27,7 +27,7 @@ $httpAuth->fromArray([
 
 ### Setters
 
-`urlencode()` is not used in these examples for brevity, but also because these values don't need encoding.
+`urlencode()` is not used here for brevity, but also because these values don't need encoding.
 
 ```php
 // These setters all result in the same URL
