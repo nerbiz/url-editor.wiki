@@ -1,4 +1,4 @@
-You can provide a URL to the UrlEditor's constructor, and if you don't, the current URL will be used.  
+You can provide a URL to the UrlEditor's constructor, or use the current URL by providing 'current'.  
 _The fragment (anchor) of the URL will not be set when using the current URL, because that is client-side._
 
 ```php
@@ -9,29 +9,43 @@ $url = 'https://example.com/page/subpage?foo=bar&test=1#lorem-ipsum';
 $urlEditor = new UrlEditor($url);
 
 // Using the current URL
-$urlEditor = new UrlEditor();
+$urlEditor = new UrlEditor('current');
 
-// Or provide a URL after constructing
+// Or provide a URL after constructing an empty object
+$urlEditor = new UrlEditor();
 $urlEditor->fromString($url);
 ```
 
-You can check and change whether the URL is secure, as well as change the 'base' of the domain name.  
-To edit other parts of the URL, see the other Wiki pages.
+You can do some basic things with the main object. To edit other parts of the URL, see the other Wiki pages.
 
 ```php
+// Example URL
 $urlEditor = new UrlEditor('https://one.two.example.com');
+```
 
+#### See or change whether a URL is secure:
+```php
 $urlEditor->isSecure();
 // true
 
 $urlEditor->setIsSecure(false);
 // http://one.two.example.com
+```
 
+#### Get or set the base of the domain name
+```php
 $urlEditor->getDomainBase();
 // example
 
 $urlEditor->setDomainBase('another-example');
 // http://one.two.another-example.com
+```
+
+#### Check if a URL is valid
+```php
+// This can be any URL, regardless of what the object contains
+$urlEditor->checkUrl('invalid-url');
+// false
 ```
 
 You can get the base URL and full URL using the corresponding methods:
