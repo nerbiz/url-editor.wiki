@@ -1,12 +1,13 @@
 This trait adds some array operations for convenience.
 
-Example URL:
 ```php
+// Example URL
 $url = 'https://example.com/page/subpage';
 $urlEditor = new UrlEditor($url);
 ```
 
-Check whether an item exists:
+### Check whether an item exists
+
 ```php
 $urlEditor->getSlugs()->has('subpage');
 // true
@@ -15,7 +16,8 @@ $urlEditor->getSlugs()->has('foo');
 // false
 ```
 
-Add items:
+### Add items
+
 ```php
 // Append an item
 $urlEditor->getSlugs()->append('another');
@@ -30,7 +32,8 @@ $urlEditor->getSlugs()->addAt(2, 'between');
 // https://example.com/first/page/between/subpage/another
 ```
 
-Remove items:
+### Remove items
+
 ```php
 // Append the same slugs for the remove example
 $urlEditor->getSlugs()->append('another');
@@ -50,7 +53,8 @@ $urlEditor->getSlugs()->removeAt(2);
 // https://example.com/first/page/subpage
 ```
 
-Classes that have this trait:  
+### Classes that have this trait
+
 [Subdomains](https://github.com/nerbiz/url-editor/wiki/Subdomains)  
 [Tld](https://github.com/nerbiz/url-editor/wiki/Tld)  
 [Slugs](https://github.com/nerbiz/url-editor/wiki/Slugs)
