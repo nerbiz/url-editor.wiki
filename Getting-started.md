@@ -24,6 +24,7 @@ $urlEditor = new UrlEditor('https://one.two.example.com');
 ```
 
 #### See or change whether a URL is secure:
+
 ```php
 $urlEditor->isSecure();
 // true
@@ -33,6 +34,7 @@ $urlEditor->setIsSecure(false);
 ```
 
 #### Get or set the base of the domain name
+
 ```php
 $urlEditor->getDomainBase();
 // example
@@ -42,13 +44,14 @@ $urlEditor->setDomainBase('another-example');
 ```
 
 #### Check if a URL is valid
+
 ```php
 // This can be any URL, regardless of what the object contains
 $urlEditor->checkUrl('invalid-url');
 // false
 ```
 
-You can get the base URL and full URL using the corresponding methods:
+#### Get the base URL and full URL
 
 ```php
 $url = 'https://example.com/page?foo=bar';
