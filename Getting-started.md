@@ -18,14 +18,11 @@ $urlEditor->fromString($url);
 
 You can do some basic things with the main object. To edit other parts of the URL, see the other Wiki pages.
 
-```php
-// Example URL
-$urlEditor = new UrlEditor('https://one.two.example.com');
-```
-
 #### See or change whether a URL is secure:
 
 ```php
+$urlEditor = new UrlEditor('https://one.two.example.com');
+
 $urlEditor->isSecure();
 // true
 
@@ -36,6 +33,8 @@ $urlEditor->setIsSecure(false);
 #### Get or set the base of the domain name
 
 ```php
+$urlEditor = new UrlEditor('https://one.two.example.com');
+
 $urlEditor->getDomainBase();
 // example
 
