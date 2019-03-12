@@ -1,12 +1,13 @@
 This trait adds some associative array operations for convenience.
 
-Example URL:
 ```php
+// Example URL
 $url = 'https://example.com?foo=bar&test=1';
 $urlEditor = new UrlEditor($url);
 ```
 
-Check whether an item exists:
+### Check whether an item exists
+
 ```php
 $urlEditor->getParameters()->has('foo');
 // true
@@ -15,7 +16,8 @@ $urlEditor->getParameters()->has('bar');
 // false
 ```
 
-Get the value of an item:
+### Get the value of an item
+
 ```php
 $urlEditor->getParameters()->get('foo');
 // 'bar'
@@ -32,7 +34,8 @@ $urlEditor->getParameters()->get('bar', 'default');
 // 'default'
 ```
 
-Add items:
+### Add items
+
 ```php
 $urlEditor->getParameters()->add('another', 'value');
 // https://example.com?foo=bar&test=1&another=value
@@ -44,7 +47,8 @@ $urlEditor->getParameters()->mergeWith([
 // https://example.com?foo=bar&test=1&another=value&one=&two=2
 ```
 
-Remove items:
+### Remove items
+
 ```php
 $urlEditor->getParameters()
     ->remove('another')
@@ -58,5 +62,6 @@ $urlEditor->getParameters()->removeAt(10);
 // No effect, because there aren't 11 items
 ```
 
-Classes that have this trait:  
+### Classes that have this trait
+
 [Parameters](https://github.com/nerbiz/url-editor/wiki/Parameters)
