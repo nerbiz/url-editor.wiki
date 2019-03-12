@@ -15,24 +15,36 @@ $urlEditor = new UrlEditor();
 $urlEditor->fromString($url);
 ```
 
-You can check if the URL is secure, or change that. To edit other parts of the URL, see the other Wiki pages.
+You can check and change whether the URL is secure, as well as change the 'base' of the domain name.  
+To edit other parts of the URL, see the other Wiki pages.
 
 ```php
+$urlEditor = new UrlEditor('https://one.two.example.com');
+
 $urlEditor->isSecure();
 // true
 
 $urlEditor->setIsSecure(false);
-// http://example.com/page?foo=bar#lorem-ipsum
+// http://one.two.example.com
+
+$urlEditor->getDomainBase();
+// example
+
+$urlEditor->setDomainBase('another-example');
+// http://one.two.another-example.com
 ```
 
 You can get the base URL and full URL using the corresponding methods:
 
 ```php
+$url = 'https://example.com/page?foo=bar';
+$urlEditor = new UrlEditor($url);
+
 $urlEditor->getBase();
-// http://example.com
+// https://example.com
 
 $urlEditor->getFull();
-// http://example.com/page?foo=bar#lorem-ipsum
+// https://example.com/page?foo=bar
 ```
 
 When you're satisfied with how the URL looks, you can redirect to it, optionally providing an HTTP status code.  
@@ -54,8 +66,8 @@ $url = 'https://example.com/';
 $urlEditor = new UrlEditor($url);
 
 $urlEditor->getSlugs()
-    ->append('one')
-    ->append('two');
+    ->append('two')
+    ->prepend('one');
 
 $urlEditor->getFull();
 // https://example.com/one/two
