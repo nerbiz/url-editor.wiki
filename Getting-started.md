@@ -63,10 +63,24 @@ $urlEditor->getFull();
 // https://example.com/page?foo=bar
 ```
 
-When you're satisfied with how the URL looks, you can redirect to it, optionally providing an HTTP status code.  
+#### Redirect
+
+You can redirect to the URL, optionally providing an HTTP status code.  
 Of course you should be careful when using 301 redirects, unless you know what you're doing. The default status code is 302 for safety.
 
 ```php
+$urlEditor = new UrlEditor('http://example.com');
+
+// Some adjustments
+$urlEditor->setIsSecure(true)
+    ->setDomainBase('another-example');
+$urlEditor->getSubdomains()->fromArray(['one', 'two']);
+$urlEditor->getTld()->fromArray(['co', 'uk']);
+$urlEditor->getSlugs()->fromArray(['page', 'subpage']);
+
+// New URL:
+// https://one.two.another-example.co.uk/page/subpage
+
 $urlEditor->redirect();
 // Redirect with status code 302
 
