@@ -18,7 +18,7 @@ $urlEditor->fromString($url);
 
 You can do some basic things with the main object. To edit other parts of the URL, see the other Wiki pages.
 
-#### See or change whether a URL is secure:
+### See or change whether a URL is secure:
 
 ```php
 $urlEditor = new UrlEditor('https://one.two.example.com');
@@ -30,7 +30,7 @@ $urlEditor->setIsSecure(false);
 // http://one.two.example.com
 ```
 
-#### Get or set the base of the domain name
+### Get or set the base of the domain name
 
 ```php
 $urlEditor = new UrlEditor('https://one.two.example.com');
@@ -42,7 +42,7 @@ $urlEditor->setDomainBase('another-example');
 // https://one.two.another-example.com
 ```
 
-#### Check if a URL is valid
+### Check if a URL is valid
 
 ```php
 // This can be any URL, regardless of what the object contains
@@ -50,7 +50,7 @@ $urlEditor->checkUrl('invalid-url');
 // false
 ```
 
-#### Get the base URL and full URL
+### Get the base URL and full URL
 
 ```php
 $url = 'https://example.com/page?foo=bar';
@@ -63,7 +63,7 @@ $urlEditor->getFull();
 // https://example.com/page?foo=bar
 ```
 
-#### Redirect
+### Redirect
 
 You can redirect to the URL, optionally providing an HTTP status code.  
 Of course you should be careful when using 301 redirects, unless you know what you're doing. The default status code is 302 for safety.
