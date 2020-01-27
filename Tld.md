@@ -28,7 +28,7 @@ The `fromString()` method expects a literal TLD, like 'co.uk', but it can be use
 
 ```php
 // Having https://example.com as an example
-$urlEditor->getTld()->fromHost('example.co.uk');
+$urlEditor->getTld()->fromHost('foobar.co.uk');
 
 // https://example.co.uk
 $urlEditor->getFull();
